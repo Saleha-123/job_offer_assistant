@@ -1,0 +1,19 @@
+candidate_name,company,location,salary,remote,commute_time,vacation_days,growth_potential,work_culture,job_security,recommended
+Ahmed Raza,Systems Limited,Lahore,150000,False,35,18,7,7,8,1
+Bilal Hussain,NetSol Technologies,Lahore,120000,False,40,16,6,6,7,0
+Ayesha Siddiqui,10Pearls,Karachi,180000,True,0,20,8,8,8,1
+Fatima Noor,Folio3,Karachi,110000,False,50,14,5,6,6,0
+Omar Farooq,Devsinc,Lahore,160000,True,0,18,7,7,7,1
+Zainab Malik,Arbisoft,Lahore,220000,True,0,22,9,9,9,1
+Hassan Abbas,Techlogix,Islamabad,135000,False,30,16,6,7,7,0
+Sana Iqbal,VentureDive,Karachi,170000,True,0,19,8,8,7,1
+Usman Tariq,Confiz,Lahore,95000,False,45,12,4,5,5,0
+Mariam Sheikh,Contour Software,Lahore,145000,False,25,17,7,7,8,1
+Hamza Siddiqui,Tkxel,Lahore,100000,False,55,14,5,5,6,0
+Khadija Anwar,Cubix,Karachi,130000,True,0,15,6,6,6,0
+Imran Qureshi,Xgrid,Remote,190000,True,0,21,9,8,8,1
+Sadia Yousaf,Afiniti,Karachi,210000,False,40,20,8,7,7,1
+Tariq Mehmood,Careem Pakistan,Karachi,125000,False,35,16,6,6,6,0
+Nida Aslam,Bitsol Technologies,Lahore,90000,False,60,10,4,5,5,0
+Faisal Karim,Markaz,Islamabad,155000,True,0,18,7,8,7,1
+Aisha Rehman,Bazaar Technologies,Karachi,115000,False,38,13,5,6,6,0
